@@ -1,4 +1,7 @@
 ## Hi there 👋
+I'm Anuhas Jayawardana
+###
+Mechanical Engineering Undergraduate at University of Moratuwa, Sri Lanka.
 
 <!--
 **AnuhasJayawardana/AnuhasJayawardana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
